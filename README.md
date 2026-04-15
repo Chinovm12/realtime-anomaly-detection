@@ -142,10 +142,10 @@ The K-Means model with distance-based thresholding achieves:
 | **Recall** | 100% |
 | **F1 Score** | 100% |
 
-### Why Distance Threshold?
-Standard K-Means assigns points to the nearest cluster, which can misclassify edge cases. 
-By calculating the Euclidean distance from the "normal" cluster center and applying a threshold, 
-we create a clear decision boundary that eliminates false negatives.
+
+A distance threshold was used because standard K-Means assigns points to the nearest cluster, 
+which can misclassify edge cases. By calculating the Euclidean distance from the "normal" cluster
+center and applying a threshold, we create a clear decision boundary that eliminates false negatives.
 
 ---
 
